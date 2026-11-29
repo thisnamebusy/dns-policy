@@ -78,6 +78,7 @@ ps4updptl.ru.np.community.playstation.net     # Российский адрес 
 ps4-system.sec.np.dl.playstation.net          # Системные конфигурации и фоновые службы PS4
 ps4-eb.ww.np.dl.playstation.net               # Конфигурационные XML: доступность сервисов и запуск приложений
 post.p01.ps4.update.playstation.net           # Адрес инфраструктуры обновлений PS4, точная функция не подтверждена
+duk01.ps4.update.playstation.net              # Обновление ps4
 
 # PS5
 # ---
