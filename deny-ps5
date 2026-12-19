@@ -1,0 +1,29 @@
+# PlayStation Domains
+# ===================
+
+# PS5
+# ---
+
+ps5.update.playstation.net                  # Проверка и загрузка системных прошивок PS5
+# ps5.np.playstation.net                      # Служебный сервер PS5, точная функция не установлена
+# sgst.prod.dl.playstation.net                # Сведения о патчах игр PS5 и ссылки на пакеты обновлений
+# ps5-multi-bundle-ota.rnps.dl.playstation.net # Доставка компонентов интерфейса PS5, RNPS
+# home.rnps.dl.playstation.net                # Ресурсы домашнего интерфейса PS5
+# home-lambda.rnps.dl.playstation.net         # Компонент домашнего интерфейса PS5
+# control-center.rnps.dl.playstation.net      # Ресурсы центра управления PS5
+# profile.rnps.dl.playstation.net             # Компонент профиля пользователя PS5
+# gaming-lounge.rnps.dl.playstation.net       # Компонент игрового интерфейса PS5
+# invitation-dialog.rnps.dl.playstation.net   # Компонент приглашений PS5
+# player-selection-dialog.rnps.dl.playstation.net # Компонент выбора игроков PS5
+# notification-overlay.rnps.dl.playstation.net # Компонент уведомлений PS5
+# igc-browse.rnps.dl.playstation.net          # Компонент RNPS, точная функция не установлена
+# feature-discovery-device-dialog.rnps.dl.playstation.net # Диалог обнаружения функций PS5
+# uam-fs.rnps.dl.playstation.net              # Системный компонент RNPS, точная функция не установлена
+# chimera-lambda.rnps.dl.playstation.net      # Компонент RNPS, точная функция не установлена
+# millenniumfalcon.rnps.dl.playstation.net    # Компонент RNPS, точная функция не установлена
+# monte-carlo.rnps.dl.playstation.net         # Компонент RNPS, точная функция не установлена
+# ppr-crl.rnps.dl.playstation.net             # Служебный ресурс RNPS, точная функция не установлена
+fjp01.ps5.update.playstation.net              # Получение списка обновлений
+djp01.ps5.update.playstation.net              # Сервер загрузки прошивки для японского направления
+dus01.ps5.update.playstation.net              # Сервер загрузки прошивки для американского направления
+pc.ps5.update.playstation.net                # Скачивание прошивки через официальный сайт Sony для обновления с USB
