@@ -1,0 +1,18 @@
+# PlayStation Domains
+# ===================
+
+# PS4
+# ---
+
+ps4.update.playstation.net                    # Проверка и загрузка прошивок PS4, региональные серверы d/f/h
+ps4.updptl.np.community.playstation.net       # Портал обновлений PS4, точная роль запросов не установлена
+ps4.updptl.sp-int.community.playstation.net   # Портал обновлений PS4, тестовая среда SP-INT
+ps4updptl.eu.np.community.playstation.net     # Европейский портал обновлений PS4
+ps4updptl.uk.np.community.playstation.net     # Британский портал обновлений PS4, по специализированным спискам
+ps4updptl.jp.np.community.playstation.net     # Японский портал обновлений PS4
+ps4updptl.jp.sp-int.community.playstation.net # Японский портал PS4, тестовая среда SP-INT
+ps4updptl.ru.np.community.playstation.net     # Российский адрес портала PS4, по пользовательским спискам
+ps4-system.sec.np.dl.playstation.net          # Системные конфигурации и фоновые службы PS4
+ps4-eb.ww.np.dl.playstation.net               # Конфигурационные XML: доступность сервисов и запуск приложений
+post.p01.ps4.update.playstation.net           # Адрес инфраструктуры обновлений PS4, точная функция не подтверждена
+duk01.ps4.update.playstation.net              # Обновление ps4
