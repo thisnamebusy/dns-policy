@@ -4,6 +4,7 @@
 # Global / Shared
 # ---------------
 
+||placeholder.invalid^
 # playstation.net                              # Основная инфраструктура PSN, обновлений и загрузок всех поколений
 # playstation.com                              # Официальный сайт, учётные записи, Store и API
 # playstation.org                              # Домен Sony; самостоятельная функция для консолей не подтверждена
