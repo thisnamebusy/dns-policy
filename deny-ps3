@@ -1,0 +1,24 @@
+# PlayStation Domains
+# ===================
+
+# PS3
+# ---
+
+ps3.update.playstation.net                    # Проверка и загрузка системных прошивок PS3, все регионы
+ps3.download.playstation.net                  # Исторический домен загрузок PS3, точная роль не уточнена
+a0.ww.np.dl.playstation.net                   # Проверка доступных обновлений игр PS3
+b0.ww.np.dl.playstation.net                   # Загрузка пакетов обновлений игр PS3
+a0.ww.dl.playstation.net                      # Проверка обновлений игр, исторический адрес
+xmb-e.dl.playstation.net                      # Ресурсы разделов XMB, связанных с PSN
+mercury.dl.playstation.net                    # Рекламные видеоролики раздела What's New
+nsx.np.dl.playstation.net                     # Предпросмотр и загрузки PlayStation Store
+nsx-e.np.dl.playstation.net                   # Рекламные ресурсы PlayStation Store
+infoboard.ww.dl.playstation.net               # Информационная панель XMB
+service.playstation.net                       # Служебные соединения PS3, функция не детализирована
+ares.dl.playstation.net                       # Преимущественно обновления игр
+apollo.dl.playstation.net                     # Преимущественно изображения PlayStation Store
+poseidon.dl.playstation.net                   # Видеоролики, обои и игровые ресурсы
+#zeus.dl.playstation.net                       # Игры PS3/PSP и дополнительный контент DLC
+pkg.ww.home.playstation.net                   # Загрузка пакетов PlayStation Home
+select.ww.home.playstation.net                # Выбор страны и продукта PlayStation Home
+us.np.adproxy.ndmdhs.com                      # Информационная строка XMB
